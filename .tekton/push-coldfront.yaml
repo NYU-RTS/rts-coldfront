@@ -20,7 +20,7 @@ spec:
     - name: build_namespace
       value: "rtc-builds"
     - name: output_image
-      value: "registry.cloud.rt.nyu.edu/nyu-rts/coldfront/coldfront"
+      value: "registry.cloud.rt.nyu.edu/nyu-rts/coldfront"
     - name: tag_type
       value: "sha"
   pipelineSpec:
